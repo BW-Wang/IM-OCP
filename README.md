@@ -1,6 +1,6 @@
 # Mirror Online Conformal Prediction with Intermittent Feedback
 
-Official code for the paper **"B. Wang, M. Zecchin and O. Simeone, "Mirror Online Conformal Prediction With Intermittent Feedback," in IEEE Signal Processing Letters, vol. 32, pp. 2888-2892, 2025"**.
+Official code for the paper **"B. Wang, M. Zecchin and O. Simeone, "Mirror Online Conformal Prediction With Intermittent Feedback," *IEEE Signal Process. Lett.*, vol. 32, pp. 2888-2892, 2025"**.
 
 ## Methods
 
