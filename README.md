@@ -8,7 +8,7 @@ All methods live in [`src/Methods.py`](src/Methods.py) and share the same interf
 they take a stream of conformity `scores`, a binary `feedback_index` (was feedback observed
 at step `t`?), the per-step observation probability `feedback_p`, and a target `confidence`.
 
-**Regularizers / mirror maps** supported by the mirror-based methods: `Euclidean`,
+**Regularizers / mirror maps** supported by the IM-OCP: `Euclidean`,
 `Entropy`, `Uniform`, `Triangular`, `Gaussian` (the last two are parameterized by
 `mean` / `var`).
 
