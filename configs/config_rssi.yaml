@@ -1,0 +1,33 @@
+name: "RSSI"
+epoch: 1
+confidence: 0.9
+Location: "scores_long"
+methods: 
+  I_ACI:
+    lr: "Decaying"
+  IM_OCP:
+    regularizer:
+      - Uniform
+      - Triangular
+      - Gaussian
+    lr: "Decaying"
+    mean: 0.1
+    var: 0.5
+    chi: 1
+  # IB_ACI:
+  #   regularizer:
+  #     - Uniform
+  #     - Triangular
+  #     - Gaussian
+  #   lr: "Decaying"
+  #   mean: 0.1
+  #   var: 0.5
+  Fast_IB_ACI:
+    regularizer:
+      - Uniform
+      - Triangular
+      - Gaussian
+    lr: "Decaying"
+    mean: 0.1
+    var: 0.5
+    bins: 50

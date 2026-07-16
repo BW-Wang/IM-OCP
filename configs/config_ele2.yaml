@@ -1,0 +1,30 @@
+name: "ele2"
+epoch: 1
+confidence: 0.9
+methods: 
+  I_ACI:
+    lr: "Decaying"
+  IM_OCP:
+    regularizer:
+      - Triangular
+      - Gaussian
+    lr: "Decaying"
+    mean: 0.2
+    var: 0.5
+    chi: 1
+  IB_ACI:
+    regularizer:
+      - Triangular
+      - Gaussian
+    lr: "Decaying"
+    mean: 0.2
+    var: 0.5
+  # Fast_IB_ACI:
+  #   regularizer:
+  #     - Triangular
+  #     - Gaussian
+  #   lr: "Decaying"
+  #   mean: 0.01
+  #   var: 0.5
+  #   bins: 50
+

@@ -1,0 +1,67 @@
+# name: "RSSI"
+name: "Synthetic"
+epoch: 10
+confidence: 0.9
+methods: 
+  I_ACI:
+    lr: "Decaying"
+  IM_OCP:
+    regularizer:
+      Gaussian_1:
+        type: Gaussian
+        mean: 0.1
+        var: 0.5
+      Gaussian_2:
+        type: Gaussian
+        mean: 0.5
+        var: 0.5
+      Gaussian_3:
+        type: Gaussian
+        mean: 0.9
+        var: 0.5
+    # regularizer:
+    #   Triangular_1:
+    #     type: Triangular
+    #     mean: 0
+    #   Triangular_2:
+    #     type: Triangular
+    #     mean: 0.5
+    #   Triangular_3:
+    #     type: Triangular
+    #     mean: 1
+    lr: "Decaying"
+    chi: 1
+  # IB_ACI:
+  #   regularizer:
+  #     - Triangular
+  #     - Gaussian
+  #   lr: "Decaying"
+  #   mean: 0.8
+  #   var: 1
+  Fast_IB_ACI:
+    regularizer:
+      Gaussian_1:
+        type: Gaussian
+        mean: 0.1
+        var: 0.5
+      Gaussian_2:
+        type: Gaussian
+        mean: 0.5
+        var: 0.5
+      Gaussian_3:
+        type: Gaussian
+        mean: 0.9
+        var: 0.5
+    # regularizer:
+    #   Triangular_1:
+    #     type: Triangular
+    #     mean: 0
+    #   Triangular_2:
+    #     type: Triangular
+    #     mean: 0.5
+    #   Triangular_3:
+    #     type: Triangular
+    #     mean: 1
+    lr: "Decaying"
+    bins: 50
+
