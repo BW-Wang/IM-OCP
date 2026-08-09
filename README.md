@@ -62,7 +62,7 @@ minimal example. Commented-out method blocks can be enabled by uncommenting them
 ## Citation
 
 ```bibtex
-@article{mirror_ocp_intermittent,
+@article{bowen_2025_spl,
   author={Wang, Bowen and Zecchin, Matteo and Simeone, Osvaldo},
   journal={IEEE Signal Processing Letters}, 
   title={Mirror Online Conformal Prediction With Intermittent Feedback}, 
